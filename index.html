@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Yadricha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand-mark" href="#top" aria-label="Back to top">Y</a>
+      <nav aria-label="Birthday sections">
+        <a href="#letter">Letter</a>
+        <a href="#memories">Memories</a>
+        <a href="#song">Song</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Birthday hero for Yadricha">
+        <img
+          class="hero-photo"
+          src="assets/yadricha-photo-2.png"
+          alt="Yadricha smiling with her birthday cake"
+        />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">June lights, soft shadows, one birthday star</p>
+          <h1>Happy birthday, Yadricha.</h1>
+          <p class="hero-line">
+            Tonight has your name written all over it: quiet glow, pink cake,
+            black lace, and the kind of smile that makes the room go still.
+          </p>
+          <a class="hero-action" href="#song">Start the night</a>
+        </div>
+      </section>
+
+      <section class="song-strip" id="song" aria-label="Joji song player">
+        <div>
+          <p class="section-kicker">Now playing</p>
+          <h2>Joji // SLOW DANCING IN THE DARK</h2>
+          <p class="song-note" id="songStatus">
+            Local MP3 player. Public Pages uses an original midnight audio loop
+            if the MP3 is not included.
+          </p>
+        </div>
+        <button class="play-button" type="button" id="playSong">
+          <span class="play-icon" aria-hidden="true"></span>
+          Start Joji
+        </button>
+        <div class="player-shell" id="playerShell" aria-live="polite">
+          <audio id="birthdayAudio" preload="auto" controls>
+            <source src="assets/joji-slow-dancing.mp3" type="audio/mpeg" />
+            Your browser cannot play this audio file.
+          </audio>
+        </div>
+      </section>
+
+      <section class="letter-section" id="letter">
+        <div class="letter-heading">
+          <p class="section-kicker">For her</p>
+          <h2>A birthday note, after midnight</h2>
+        </div>
+        <article class="letter">
+          <p>
+            Happy birthday, Yadricha. Some people arrive like daylight, but you
+            arrive softer than that, like a song playing from another room,
+            like the last warm color left in the sky.
+          </p>
+          <p>
+            I hope this year treats you gently. I hope it gives you the kind of
+            love that does not make noise just to be noticed, the kind that sits
+            beside you, remembers your favorite songs, and stays when the world
+            turns dim.
+          </p>
+          <p>
+            You deserve candles that keep burning, wishes that find their way
+            back to you, and nights where every sad little melody somehow ends
+            in your smile. Today is yours. Every soft second of it.
+          </p>
+        </article>
+      </section>
+
+      <section class="split-moment" aria-label="Birthday wishes">
+        <div class="wish-track">
+          <span>Stay golden</span>
+          <span>Stay unreal</span>
+          <span>Stay loved</span>
+          <span>Stay Yadricha</span>
+        </div>
+        <div class="wish-copy">
+          <p>
+            If the night ever feels too heavy, may music find you first. May
+            every quiet dream you have been carrying become brave enough to
+            step into the light.
+          </p>
+        </div>
+      </section>
+
+      <section class="memories" id="memories">
+        <div class="section-intro">
+          <p class="section-kicker">The film roll</p>
+          <h2>Little scenes from a beautiful night</h2>
+        </div>
+        <div class="photo-grid">
+          <figure class="photo-card tall">
+            <img
+              src="assets/yadricha-photo-2.png"
+              alt="Yadricha holding a birthday cake"
+            />
+            <figcaption>Birthday glow, cake in hand.</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img
+              src="assets/yadricha-photo-1.jpg"
+              alt="Yadricha and friends taking a mirror photo"
+            />
+            <figcaption>Mirror lights, favorite people, soft chaos.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="finale" aria-label="Final birthday wish">
+        <p class="section-kicker">One more time</p>
+        <h2>Happy birthday, Yadricha.</h2>
+        <p>
+          May your year feel like the chorus everyone waits for: honest,
+          luminous, a little heartbreaking, and completely unforgettable.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
